@@ -1,18 +1,18 @@
 # Sistema de Pedidos - Canal de Releases
 
-Repositorio publico dedicado a distribuicao de versoes (`.exe`) e atualizacoes automaticas do **Sistema de Pedidos**, aplicacao desktop Windows em uso real.
+Repositório público dedicado à distribuição de versões (\.exe\) e atualizações automáticas do **Sistema de Pedidos**, aplicação desktop Windows em uso real.
 
-O codigo-fonte principal permanece em repositorio privado por conter regras especificas da operacao.
+O código-fonte principal permanece em repositório privado por conter regras específicas da operação.
 
-## Como funciona a distribuicao
+## Como funciona a distribuição
 
-- Ao iniciar (e periodicamente em segundo plano), o aplicativo instalado consulta a release mais recente publicada neste repositorio via API do GitHub.
-- Quando ha uma versao nova disponivel, o modulo de atualizacao baixa o executavel, valida o pacote e aplica a troca de forma automatica.
-- O controle de versao minima obrigatoria, telemetria de instalacoes e backup comprimido na nuvem opera em um painel administrativo rodando em Cloudflare Workers (D1 + KV).
+- Ao iniciar (e periodicamente em segundo plano), o aplicativo instalado consulta a release mais recente publicada neste repositório via API do GitHub.
+- Quando há uma versão nova disponível, o módulo de atualização baixa o executável, valida o pacote e aplica a troca de forma automática.
+- O controle de versão mínima obrigatória, telemetria de instalações e backup comprimido na nuvem opera em um painel administrativo rodando em Cloudflare Workers (D1 + KV).
 
-## Arquitetura da aplicacao principal
+## Arquitetura da aplicação principal
 
 - **Desktop:** Python, CustomTkinter e SQLite (compilado com PyInstaller).
-- **Financeiro:** conta consolidada por cliente com rateio de pagamentos parciais em centavos em transacao atomica.
-- **Modo tablet offline-first:** sincronizacao versionada com tablet Android/Windows e acesso remoto automatico via tunel.
-- **Licitacoes publicas:** consulta combinada ao PNCP, Compras RS e portal municipal com cache local separado e controle de rate limit.
+- **Financeiro:** conta consolidada por cliente com rateio de pagamentos parciais em centavos em transação atômica.
+- **Modo tablet offline-first:** sincronização versionada com tablet Android/Windows e acesso remoto automático via túnel.
+- **Licitações públicas:** consulta combinada ao PNCP, Compras RS e portal municipal com cache local separado e controle de rate limit.

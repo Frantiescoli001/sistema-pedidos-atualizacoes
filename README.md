@@ -1,6 +1,6 @@
 # Sistema de Pedidos - Canal de Releases
 
-Repositório público dedicado à distribuição de versões (\.exe\) e atualizações automáticas do **Sistema de Pedidos**, aplicação desktop Windows em uso real.
+Repositório público dedicado à distribuição de versões (`.exe`) e atualizações automáticas do **Sistema de Pedidos**, aplicação desktop Windows em uso real.
 
 O código-fonte principal permanece em repositório privado por conter regras específicas da operação.
 
